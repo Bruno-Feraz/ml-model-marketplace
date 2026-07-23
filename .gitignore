@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+.next/
+dist/
+
+# Models
+models/*
+!models/.gitkeep
+mlruns/
+*.pkl
+*.h5
+*.pt
+*.onnx
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Testing
+.pytest_cache/
+coverage/
